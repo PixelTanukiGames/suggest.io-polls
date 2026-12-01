@@ -1,8 +1,13 @@
 # Suggest.io the Suggestion Poll Overlay
 
 Chat suggests poll options, upvotes them and spends channel points for additonal upvotes, on an overlay for OBS or Streamlabs Desktop.
+<p align="left">
+  <img src="Pixel%20Tanuki%20Games%20Logo.png" alt="Pixel Tanuki Games Logo" width="15%">
+  &nbsp;&nbsp;&nbsp;
+  <img src="Tentacle%20logo.png" alt="Tentacle Logo" width="15%">
+</p>
 
-Stable Build 1 · December 1, 2026 · Pixel Tanuki Games
+Stable Build 1 · December 1, 2026 · Pixel Tanuki Games · Made with [Tentacle](https://www.tentacle.live)
 
 - [OBS setup](#obs-setup)
 - [Streamlabs Desktop setup](#streamlabs-desktop-setup)
@@ -152,4 +157,9 @@ Use a second account or a friend who isn't a mod.
 
 ---
 
-© 2026 Pixel Tanuki Games
+© 2026 Pixel Tanuki Games · Made with [Tentacle](https://www.tentacle.live)
+<p align="left">
+  <img src="Pixel%20Tanuki%20Games%20Logo.png" alt="Pixel Tanuki Games Logo" width="15%">
+  &nbsp;&nbsp;&nbsp;
+  <img src="Tentacle%20logo.png" alt="Tentacle Logo" width="15%">
+</p>
