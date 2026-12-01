@@ -134,7 +134,7 @@ Use a second account or a friend who isn't a mod.
 | Problem | What to try |
 |---|---|
 | OBS: blank dock or file error | Check the address starts with `file:///`, uses forward slashes and ends in the file name. |
-| OBS: waiting, or not responding | Check the source uses the v8 file. The overlay's link line should show **connected** and **build 8**. |
+| OBS: waiting, or not responding | Check the source uses the v1 file. The overlay's link line should show **connected** and **build 1**. |
 | Streamlabs: panel not responding | Check both Browser Sources are in the active scene, then refresh them. |
 | Streamlabs: Website box is empty | Check the link starts with `https://` and opens in a normal browser. |
 | Overlay not found | Check the overlay is running, online control is on and the code is current. |
