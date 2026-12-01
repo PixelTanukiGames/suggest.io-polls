@@ -26,6 +26,7 @@ Stable Build 1 · December 1, 2026 · Pixel Tanuki Games
 6. **Add the control dock.** Open **Docks › Custom Browser Docks**. Add **Poll Controls** with the file's address, like `file:///C:/Users/you/Poll/suggestion-poll-controls-v1.html`. Enter the same password and port, then press **Connect**.
 7. **Choose embedded mode.** In the Interact window, press **Use Tentacle (embedded)** if you see it.
 8. **Sign in to Twitch.** Press **Connect** (or **Sign in again**), then **Copy link** and open it in your browser. Check the code matches (**Copy code** copies it), then approve.
+9. Optional: Open `suggestion-poll-controls-v1.html` in the browser for the same controls in browser.
 
 After sign-in, both rewards are created for you.
 
