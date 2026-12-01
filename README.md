@@ -18,7 +18,7 @@ Stable Build 1 · December 1, 2026 · Pixel Tanuki Games
 
 ## OBS setup
 
-1. **Save the files.** Put `suggestion-poll-v1.html` and `suggestion-poll-controls-v1.html` in a permanent folder.
+1. **Download and Extract Zip.** Put `suggestion-poll-v1.html` and `suggestion-poll-controls-v1.html` in a permanent folder.
 2. **Clear the way [As Applicable].** Remove older poll sources and docks. In Twitch, delete any hand-made **Add a poll option** or **Extra vote** rewards.
 3. **Add the overlay.** Add a **Browser** source, tick **Local file**, pick `suggestion-poll-v1.html` and set about 520 × 750.
 4. **Turn on OBS WebSocket.** Open **Tools › WebSocket Server Settings**, enable the server and note the password and port.
@@ -32,7 +32,7 @@ After sign-in, both rewards are created for you.
 
 ## Streamlabs Desktop setup
 
-1. **Save the files.** Put `suggestion-poll-v1.html` and `suggestion-poll-streamlabs-controls-v1.html` in a permanent folder.
+1. **Download and Extract Zip.** Put `suggestion-poll-v1.html` and `suggestion-poll-streamlabs-controls-v1.html` in a permanent folder.
 2. **Clear the way.** Remove older poll sources, and close OBS if the poll is set up there. In Twitch, delete any hand-made **Add a poll option** or **Extra vote** rewards.
 3. **Add the overlay.** Add a **Browser Source**, turn on **Local File**, pick `suggestion-poll-v1.html` and set about 520 × 750. Leave **Shutdown source when not visible** and **Refresh browser when scene becomes active** off.
 4. **Open Interact.** Right-click the source and choose **Interact**. Ignore the OBS password box.
