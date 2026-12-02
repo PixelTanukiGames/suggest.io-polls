@@ -84,6 +84,9 @@
   <h3>Voting</h3>
   <label><input type="checkbox" id="switchVote"> Viewers can change their free vote</label>
   <div class="hint">One free vote each. If unticked, the first vote is final.</div>
+  <h3>Poll title</h3>
+  <label>Shown on the overlay <input type="text" id="titleText" maxlength="40"></label>
+  <button id="titleSave">Save</button><button id="titleDefault">Reset to default</button>
   <h3>Character limit</h3>
   <label>Per suggestion <input type="number" id="limit" min="5" max="200"></label>
   <button id="limitSave">Save</button><button id="limitDefault">Reset to default</button>
@@ -464,6 +467,7 @@ function show() {
   }
   showBans("banList", "banCount", state.banned || [], "Nobody is banned.", "Unban", name => send("unban", { name }));
   showBans("wordList", "wordCount", state.words || [], "No banned words.", "Remove", word => send("unbanword", { word }));
+  if (!$("titleText").dataset.edited && document.activeElement !== $("titleText")) $("titleText").value = state.title || "";
   if (!$("limit").dataset.edited && document.activeElement !== $("limit")) $("limit").value = state.maxLength;
   const set = (id, v) => { if (v !== undefined && document.activeElement !== $(id)) $(id).value = v; };
   set("accent", state.theme.accent || "#9146ff"); set("bg", state.theme.panel || "#120e1c");
@@ -488,8 +492,10 @@ function twice(id, label, action) {     // two clicks, so it can't happen by acc
 twice("reset", "Reset poll", () => send("reset"));
 twice("end", "End poll", () => send("end"));
 const unedit = (...ids) => ids.forEach(id => delete $(id).dataset.edited);
-twice("defaults", "Default settings", () => { unedit("limit", "entryMax", "timerMinutes", "openText", "closedText", "endText", "suggestCost", "voteCost"); send("defaults"); });
-for (const id of ["limit", "entryMax", "timerMinutes", "openText", "closedText", "endText"]) $(id).oninput = () => $(id).dataset.edited = "1";
+twice("defaults", "Default settings", () => { unedit("titleText", "limit", "entryMax", "timerMinutes", "openText", "closedText", "endText", "suggestCost", "voteCost"); send("defaults"); });
+for (const id of ["titleText", "limit", "entryMax", "timerMinutes", "openText", "closedText", "endText"]) $(id).oninput = () => $(id).dataset.edited = "1";
+$("titleSave").onclick = () => { unedit("titleText"); send("title", { text: $("titleText").value }); };
+$("titleDefault").onclick = () => { unedit("titleText"); send("title"); };
 $("limitSave").onclick = () => { unedit("limit"); send("limit", { value: Number($("limit").value) }); };
 $("limitDefault").onclick = () => { unedit("limit"); send("limit"); };
 const sendEntries = () => { unedit("entryMax");
