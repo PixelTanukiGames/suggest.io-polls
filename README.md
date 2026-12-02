@@ -2,9 +2,9 @@
 
 Chat suggests poll options, upvotes them and spends channel points for additonal upvotes, on an overlay for OBS or Streamlabs Desktop.
 <p align="left">
-  <img src="Pixel%20Tanuki%20Games%20Logo.png" alt="Pixel Tanuki Games Logo" width="15%">
+  <img src="Logos/Pixel%20Tanuki%20Games%20Logo.png" alt="Pixel Tanuki Games Logo" width="15%">
   &nbsp;&nbsp;&nbsp;
-  <img src="Tentacle%20logo.png" alt="Tentacle Logo" width="15%">
+  <img src="Logos/Tentacle%20logo.png" alt="Tentacle Logo" width="15%">
 </p>
 
 Stable Build 1 · December 1, 2026 · Pixel Tanuki Games · Made with [Tentacle](https://www.tentacle.live)
@@ -23,23 +23,23 @@ Stable Build 1 · December 1, 2026 · Pixel Tanuki Games · Made with [Tentacle]
 
 ## OBS setup
 
-1. **Download** Get the latest version from the [Releases page](https://github.com/pixeltanukigames/suggest.io-polls/releases/latest). Download `Suggestion-Poll-v1.1.zip` under **Assets**, not "Source code".
+1. **Download** Get the latest version from the [Releases page](https://github.com/pixeltanukigames/suggest.io-polls/releases/latest). Download `Suggestion-Poll-v1.1.zip`, not "Source code".
 2. **Clear the way [As Applicable].** Remove older poll sources and docks. In Twitch, delete any hand-made **Add a poll option** or **Extra vote** rewards.
-3. **Add the overlay.** Add a **Browser** source, tick **Local file**, pick `suggestion-poll-v1.1.html` and set about 520 × 750.
+3. **Add the overlay.** Add a **Browser** source, tick **Local file**, pick `suggestion-poll.html` and set about 520 × 750.
 4. **Turn on OBS WebSocket.** Open **Tools › WebSocket Server Settings**, enable the server and note the password and port.
 5. **Link the overlay.** Right-click the source, choose **Interact**, enter the password and port, then press **Link controls**. No password box? Shift+double-click the overlay's title.
-6. **Add the control dock.** Open **Docks › Custom Browser Docks**. Add **Poll Controls** with the file's address, like `file:///C:/Users/you/Poll/suggestion-poll-controls-v1.html`. Enter the same password and port, then press **Connect**.
+6. **Add the control dock.** Open **Docks › Custom Browser Docks**. Add **Poll Controls** with the file's address, like `file:///C:/Users/you/Poll/suggestion-poll-controls.html`. Enter the same password and port, then press **Connect**.
 7. **Choose embedded mode.** In the Interact window, press **Use Tentacle (embedded)** if you see it.
 8. **Sign in to Twitch.** Press **Connect** (or **Sign in again**), then **Copy link** and open it in your browser. Check the code matches (**Copy code** copies it), then approve.
-9. Optional: Open `suggestion-poll-controls-v1.1.html` in the browser for the same controls in browser.
+9. Optional: Open `suggestion-poll-controls.html` in the browser for the same controls in browser.
 
 After sign-in, both rewards are created for you.
 
 ## Streamlabs Desktop setup
 
-1. **Download** Get the latest version from the [Releases page](https://github.com/pixeltanukigames/suggest.io-polls/releases/latest). Download `Suggestion-Poll-v1.1.zip` under **Assets**, not "Source code".
+1. **Download** Get the latest version from the [Releases page](https://github.com/pixeltanukigames/suggest.io-polls/releases/latest). Download `Suggestion-Poll-v1.1.zip`, not "Source code".
 2. **Clear the way.** Remove older poll sources, and close OBS if the poll is set up there. In Twitch, delete any hand-made **Add a poll option** or **Extra vote** rewards.
-3. **Add the overlay.** Add a **Browser Source**, turn on **Local File**, pick `suggestion-poll-v1.1.html` and set about 520 × 750. Leave **Shutdown source when not visible** and **Refresh browser when scene becomes active** off.
+3. **Add the overlay.** Add a **Browser Source**, turn on **Local File**, pick `suggestion-poll.html` and set about 520 × 750. Leave **Shutdown source when not visible** and **Refresh browser when scene becomes active** off.
 4. **Open Interact.** Right-click the source and choose **Interact**. Ignore the OBS password box.
 5. **Choose embedded mode.** Press **Use Tentacle (embedded)** if you see it.
 6. **Sign in to Twitch.** Press **Connect** (or **Sign in again**), then **Copy link** and open it in your browser. Check the code matches (**Copy code** copies it), then approve.
@@ -54,7 +54,7 @@ Control the poll from any web browser. It starts switched off.
 
 1. **Turn it on.** In your OBS dock or Streamlabs control panel, go to **Online control** and press **Turn on**. Or Interact with the overlay, Shift+double-click its title and press **Turn on online control**.
 2. **Copy your code.** Press **Copy my code**. The code is copied, never shown.
-3. **Open the panel.** Open your online panel link, or open `suggestion-poll-online-v1.1.html` in a browser. Paste the code and press **Connect**. The overlay must be running.
+3. **Open the panel.** Open your online panel link, or open `suggestion-poll-online.html` in a browser. Paste the code and press **Connect**. The overlay must be running.
 
 **Online panel link:** _https://pixeltanukigames.github.io/suggest.io-polls/index.html_
 
@@ -159,7 +159,7 @@ Use a second account or a friend who isn't a mod.
 
 © 2026 Pixel Tanuki Games · Made with [Tentacle](https://www.tentacle.live)
 <p align="left">
-  <img src="Pixel%20Tanuki%20Games%20Logo.png" alt="Pixel Tanuki Games Logo" width="15%">
+  <img src="Logos/Pixel%20Tanuki%20Games%20Logo.png" alt="Pixel Tanuki Games Logo" width="15%">
   &nbsp;&nbsp;&nbsp;
-  <img src="Tentacle%20logo.png" alt="Tentacle Logo" width="15%">
+  <img src="Logos/Tentacle%20logo.png" alt="Tentacle Logo" width="15%">
 </p>
